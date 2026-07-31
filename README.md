@@ -74,5 +74,5 @@ Durante el desarrollo de esta plataforma, se priorizó:
 ---
 
 <div align="center">
-  <i>Desarrollado con 💻 por <b>[Angel E. Tarcaya]</b></i>
+  <i>Desarrollado con 💻 por <b>Angel E. Tarcaya</b></i>
 </div>
