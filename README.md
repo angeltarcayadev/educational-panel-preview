@@ -49,6 +49,9 @@ El sistema segmenta la experiencia del usuario garantizando seguridad y eficienc
 **Panel de Autenticación / Login**
 <img src="./assets/login.png" alt="Pantalla de inicio de sesión" width="100%">
 
+**Dashboard Administrativo**
+<img src="./assets/dashboard.png" alt="Panel de gestión" width="100%">
+
 ---
 
 ## 🛠️ Stack Tecnológico Detallado
