@@ -56,23 +56,23 @@ El sistema segmenta la experiencia del usuario garantizando seguridad y eficienc
 
 ## 🛠️ Stack Tecnológico Detallado
 
-* **Frontend:** React.js, Tailwind CSS *(Modifica con tus tecnologías)*
-* **Backend:** Node.js, Express, JWT para autenticación *(Modifica con tus tecnologías)*
-* **Base de Datos:** PostgreSQL / Supabase *(Modifica con tus tecnologías)*
-* **Despliegue & Hosting:** Vercel (Frontend)
-* **Diseño:** UI responsiva adaptada a dispositivos móviles y escritorio.
+* **Frontend:** HTML5, CSS3, JavaScript (Vanilla JS)
+* **Backend:** Node.js
+* **Plataforma / Herramientas:** Insforge
+* **Despliegue & Hosting:** Vercel
+* **Diseño:** UI intuitiva, moderna y 100% responsiva (adaptada a dispositivos móviles y escritorio).
 
 ---
 
 ## 🧠 Enfoque y Soluciones Técnicas
 
 Durante el desarrollo de esta plataforma, se priorizó:
-1. **Seguridad y Rutas Protegidas:** Implementación de validaciones estrictas para que cada usuario (Alumno, Preceptor, Gestión) solo acceda a los datos pertinentes a su rol.
-2. **Rendimiento:** Optimización de carga de la oferta académica mediante un diseño SPA (Single Page Application).
-3. **Escalabilidad:** Estructura modular preparada para añadir nuevas sedes o carreras sin necesidad de reescribir la lógica base.
+1. **Seguridad y Accesos Segmentados:** Implementación de validaciones para que cada tipo de usuario (Alumno, Preceptor, Gestión) acceda de forma segura y exclusiva a la información y herramientas pertinentes a su rol.
+2. **Rendimiento y Ligereza:** Al no depender de frameworks pesados en el frontend, la optimización de carga de la oferta académica se logró utilizando JavaScript puro y CSS3. Esto garantiza una navegación súper fluida y tiempos de respuesta casi instantáneos.
+3. **Escalabilidad y Modularidad:** El sistema cuenta con una estructura flexible preparada para escalar. Permite añadir nuevas sedes, resoluciones, carreras o módulos administrativos sin necesidad de reescribir la lógica base de la plataforma.
 
 ---
 
 <div align="center">
-  <i>Desarrollado con 💻 por <b>[Tu Nombre/Usuario]</b></i>
+  <i>Desarrollado con 💻 por <b>[Angel E. Tarcaya]</b></i>
 </div>
