@@ -4,10 +4,12 @@
     <strong>Sistema integral de gestión educativa y portal público</strong>
   </p>
   
-  <!-- Aquí puedes ajustar las tecnologías que usaste. Estas son de ejemplo -->
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
+  <!-- Badges de Tecnologías -->
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Insforge-FF6B6B?style=for-the-badge&logo=buffer&logoColor=white" alt="Insforge" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </div>
 
@@ -46,9 +48,6 @@ El sistema segmenta la experiencia del usuario garantizando seguridad y eficienc
 
 **Panel de Autenticación / Login**
 <img src="./assets/login.png" alt="Pantalla de inicio de sesión" width="100%">
-
-**Dashboard Administrativo**
-<img src="./assets/dashboard.png" alt="Panel de gestión" width="100%">
 
 ---
 
